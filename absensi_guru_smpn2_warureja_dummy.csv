@@ -1,0 +1,1081 @@
+id_absensi,guru_id,nama_guru,jenis_kelamin,jabatan,mata_pelajaran,tanggal,hari,bulan,semester,jam_masuk,jam_pulang,status_absensi,keterlambatan_menit,durasi_kerja_jam,lokasi_absen,metode_absensi,validasi_lokasi,keterangan
+ABS00001,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-05,Senin,2026-01,Genap 2025/2026,06:42,14:04,Hadir,0,7.37,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00002,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-05,Senin,2026-01,Genap 2025/2026,06:52,13:55,Hadir,0,7.05,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00003,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-05,Senin,2026-01,Genap 2025/2026,06:41,14:04,Hadir,0,7.38,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00004,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-05,Senin,2026-01,Genap 2025/2026,06:57,14:24,Hadir,0,7.45,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00005,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-05,Senin,2026-01,Genap 2025/2026,07:00,13:50,Hadir,0,6.83,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00006,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-05,Senin,2026-01,Genap 2025/2026,07:26,14:12,Terlambat,26,6.77,Gerbang Sekolah,QR Code,Valid,Terlambat 26 menit
+ABS00007,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-05,Senin,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00008,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-05,Senin,2026-01,Genap 2025/2026,07:00,13:52,Hadir,0,6.87,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00009,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-05,Senin,2026-01,Genap 2025/2026,06:47,13:55,Hadir,0,7.13,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00010,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-05,Senin,2026-01,Genap 2025/2026,06:46,14:02,Hadir,0,7.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00011,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-05,Senin,2026-01,Genap 2025/2026,06:59,14:08,Hadir,0,7.15,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00012,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-05,Senin,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00013,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-05,Senin,2026-01,Genap 2025/2026,06:46,14:00,Hadir,0,7.23,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00014,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-05,Senin,2026-01,Genap 2025/2026,06:57,13:54,Hadir,0,6.95,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00015,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-05,Senin,2026-01,Genap 2025/2026,06:42,14:00,Hadir,0,7.3,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00016,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:55,14:25,Hadir,0,7.5,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00017,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:59,13:53,Hadir,0,6.9,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00018,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:47,14:07,Hadir,0,7.33,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00019,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:45,14:03,Hadir,0,7.3,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00020,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:55,14:19,Hadir,0,7.4,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00021,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:52,14:24,Hadir,0,7.53,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00022,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:53,14:15,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00023,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:37,13:53,Hadir,0,7.27,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00024,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-06,Selasa,2026-01,Genap 2025/2026,07:55,14:22,Terlambat,55,6.45,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 55 menit
+ABS00025,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:51,14:06,Hadir,0,7.25,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00026,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-06,Selasa,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00027,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-06,Selasa,2026-01,Genap 2025/2026,07:32,14:05,Terlambat,32,6.55,Ruang Guru,Mobile GPS,Valid,Terlambat 32 menit
+ABS00028,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-06,Selasa,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00029,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-06,Selasa,2026-01,Genap 2025/2026,07:37,14:07,Terlambat,37,6.5,Ruang Guru,QR Code,Valid,Terlambat 37 menit
+ABS00030,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-06,Selasa,2026-01,Genap 2025/2026,06:51,13:50,Hadir,0,6.98,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00031,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:46,14:09,Hadir,0,7.38,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00032,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:37,13:55,Hadir,0,7.3,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00033,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:52,13:58,Hadir,0,7.1,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00034,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:40,14:06,Hadir,0,7.43,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00035,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:41,14:24,Hadir,0,7.72,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00036,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-07,Rabu,2026-01,Genap 2025/2026,07:24,14:20,Terlambat,24,6.93,Kantor TU,Mobile GPS,Perlu Verifikasi,Terlambat 24 menit
+ABS00037,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:49,13:57,Hadir,0,7.13,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00038,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:53,14:25,Hadir,0,7.53,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00039,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:57,13:53,Hadir,0,6.93,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00040,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:37,14:22,Hadir,0,7.75,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00041,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:52,13:58,Hadir,0,7.1,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00042,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-07,Rabu,2026-01,Genap 2025/2026,07:20,14:25,Terlambat,20,7.08,Kantor TU,Mobile GPS,Valid,Terlambat 20 menit
+ABS00043,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:46,14:17,Hadir,0,7.52,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00044,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:55,13:56,Hadir,0,7.02,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00045,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-07,Rabu,2026-01,Genap 2025/2026,06:38,14:05,Hadir,0,7.45,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00046,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:48,14:01,Hadir,0,7.22,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00047,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:37,14:18,Hadir,0,7.68,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00048,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-08,Kamis,2026-01,Genap 2025/2026,07:46,14:29,Terlambat,46,6.72,Kantor TU,Mobile GPS,Valid,Terlambat 46 menit
+ABS00049,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-08,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00050,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:40,14:14,Hadir,0,7.57,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00051,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-08,Kamis,2026-01,Genap 2025/2026,07:00,14:19,Hadir,0,7.32,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00052,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-08,Kamis,2026-01,Genap 2025/2026,07:00,14:25,Hadir,0,7.42,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00053,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:44,14:03,Hadir,0,7.32,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00054,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-08,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00055,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:51,14:00,Hadir,0,7.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00056,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:40,13:54,Hadir,0,7.23,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00057,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:47,13:57,Hadir,0,7.17,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00058,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-08,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00059,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:45,14:06,Hadir,0,7.35,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00060,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-08,Kamis,2026-01,Genap 2025/2026,06:43,14:15,Hadir,0,7.53,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00061,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:45,11:24,Hadir,0,4.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00062,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:38,11:24,Hadir,0,4.77,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00063,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:46,11:24,Hadir,0,4.63,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00064,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-09,Jumat,2026-01,Genap 2025/2026,07:33,11:59,Terlambat,33,4.43,Ruang Guru,Mobile GPS,Valid,Terlambat 33 menit
+ABS00065,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:56,11:55,Hadir,0,4.98,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00066,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:39,11:36,Hadir,0,4.95,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00067,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:39,11:37,Hadir,0,4.97,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00068,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:41,11:36,Hadir,0,4.92,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00069,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:36,11:25,Hadir,0,4.82,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00070,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:45,11:28,Hadir,0,4.72,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00071,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:49,11:55,Hadir,0,5.1,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00072,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:37,11:29,Hadir,0,4.87,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00073,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-09,Jumat,2026-01,Genap 2025/2026,06:39,11:47,Hadir,0,5.13,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00074,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-09,Jumat,2026-01,Genap 2025/2026,07:00,11:22,Hadir,0,4.37,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00075,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-09,Jumat,2026-01,Genap 2025/2026,07:47,11:31,Terlambat,47,3.73,Gerbang Sekolah,QR Code,Valid,Terlambat 47 menit
+ABS00076,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:58,12:29,Hadir,0,5.52,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00077,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-10,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00078,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-10,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00079,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:58,12:35,Hadir,0,5.62,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00080,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:36,12:50,Hadir,0,6.23,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00081,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-10,Sabtu,2026-01,Genap 2025/2026,07:00,12:34,Hadir,0,5.57,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00082,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:45,12:37,Hadir,0,5.87,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00083,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-10,Sabtu,2026-01,Genap 2025/2026,07:37,12:50,Terlambat,37,5.22,Ruang Guru,Mobile GPS,Valid,Terlambat 37 menit
+ABS00084,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-10,Sabtu,2026-01,Genap 2025/2026,07:12,12:41,Terlambat,12,5.48,Ruang Guru,Manual Admin,Valid,Terlambat 12 menit
+ABS00085,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-10,Sabtu,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00086,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:51,12:27,Hadir,0,5.6,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00087,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:36,12:47,Hadir,0,6.18,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00088,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:58,12:32,Hadir,0,5.57,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00089,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:45,12:40,Hadir,0,5.92,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00090,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-10,Sabtu,2026-01,Genap 2025/2026,06:44,12:52,Hadir,0,6.13,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00091,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-12,Senin,2026-01,Genap 2025/2026,06:57,14:08,Hadir,0,7.18,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00092,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-12,Senin,2026-01,Genap 2025/2026,06:47,14:01,Hadir,0,7.23,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00093,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-12,Senin,2026-01,Genap 2025/2026,06:35,14:09,Hadir,0,7.57,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00094,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-12,Senin,2026-01,Genap 2025/2026,06:54,14:10,Hadir,0,7.27,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00095,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-12,Senin,2026-01,Genap 2025/2026,06:51,14:20,Hadir,0,7.48,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00096,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-12,Senin,2026-01,Genap 2025/2026,07:10,14:13,Terlambat,10,7.05,Kantor TU,Mobile GPS,Valid,Terlambat 10 menit
+ABS00097,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-12,Senin,2026-01,Genap 2025/2026,06:59,14:05,Hadir,0,7.1,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00098,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-12,Senin,2026-01,Genap 2025/2026,06:39,13:51,Hadir,0,7.2,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00099,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-12,Senin,2026-01,Genap 2025/2026,06:59,13:54,Hadir,0,6.92,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00100,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-12,Senin,2026-01,Genap 2025/2026,06:57,14:14,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00101,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-12,Senin,2026-01,Genap 2025/2026,06:57,13:50,Hadir,0,6.88,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00102,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-12,Senin,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00103,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-12,Senin,2026-01,Genap 2025/2026,06:36,14:25,Hadir,0,7.82,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00104,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-12,Senin,2026-01,Genap 2025/2026,07:00,14:19,Hadir,0,7.32,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00105,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-12,Senin,2026-01,Genap 2025/2026,06:59,14:18,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00106,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:48,14:25,Hadir,0,7.62,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00107,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:50,14:18,Hadir,0,7.47,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00108,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:43,14:23,Hadir,0,7.67,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00109,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:37,14:08,Hadir,0,7.52,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00110,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:52,13:55,Hadir,0,7.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00111,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:39,14:03,Hadir,0,7.4,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00112,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:49,14:16,Hadir,0,7.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00113,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:59,13:51,Hadir,0,6.87,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00114,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-13,Selasa,2026-01,Genap 2025/2026,07:05,14:17,Terlambat,5,7.2,Kantor TU,Mobile GPS,Valid,Terlambat 5 menit
+ABS00115,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:58,14:24,Hadir,0,7.43,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00116,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:43,14:17,Hadir,0,7.57,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00117,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:56,14:15,Hadir,0,7.32,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00118,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:54,14:24,Hadir,0,7.5,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00119,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:56,13:51,Hadir,0,6.92,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00120,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-13,Selasa,2026-01,Genap 2025/2026,06:49,14:01,Hadir,0,7.2,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00121,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:49,14:10,Hadir,0,7.35,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00122,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:48,14:06,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00123,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-14,Rabu,2026-01,Genap 2025/2026,07:39,13:58,Terlambat,39,6.32,Ruang Guru,Mobile GPS,Perlu Verifikasi,Terlambat 39 menit
+ABS00124,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:55,13:52,Hadir,0,6.95,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00125,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:35,13:59,Hadir,0,7.4,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00126,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:53,14:03,Hadir,0,7.17,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00127,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:40,13:57,Hadir,0,7.28,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00128,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-14,Rabu,2026-01,Genap 2025/2026,07:11,13:56,Terlambat,11,6.75,Gerbang Sekolah,Manual Admin,Perlu Verifikasi,Terlambat 11 menit
+ABS00129,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:57,14:02,Hadir,0,7.08,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00130,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:42,13:56,Hadir,0,7.23,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00131,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:54,13:57,Hadir,0,7.05,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00132,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-14,Rabu,2026-01,Genap 2025/2026,07:27,14:29,Terlambat,27,7.03,Kantor TU,QR Code,Valid,Terlambat 27 menit
+ABS00133,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:35,14:16,Hadir,0,7.68,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00134,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-14,Rabu,2026-01,Genap 2025/2026,07:28,14:24,Terlambat,28,6.93,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 28 menit
+ABS00135,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-14,Rabu,2026-01,Genap 2025/2026,06:55,14:07,Hadir,0,7.2,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00136,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:49,14:17,Hadir,0,7.47,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00137,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-15,Kamis,2026-01,Genap 2025/2026,07:20,14:00,Terlambat,20,6.67,Kantor TU,Mobile GPS,Valid,Terlambat 20 menit
+ABS00138,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:56,14:14,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00139,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:40,14:21,Hadir,0,7.68,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00140,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:54,14:07,Hadir,0,7.22,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00141,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:37,14:05,Hadir,0,7.47,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00142,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:42,14:20,Hadir,0,7.63,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00143,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:35,13:55,Hadir,0,7.33,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00144,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:44,14:13,Hadir,0,7.48,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00145,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:58,14:25,Hadir,0,7.45,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00146,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:44,14:06,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00147,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:38,14:24,Hadir,0,7.77,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00148,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-15,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00149,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-15,Kamis,2026-01,Genap 2025/2026,06:51,14:08,Hadir,0,7.28,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00150,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-15,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00151,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:43,11:22,Hadir,0,4.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00152,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-16,Jumat,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00153,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:50,11:50,Hadir,0,5.0,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00154,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:43,11:50,Hadir,0,5.12,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00155,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:37,11:23,Hadir,0,4.77,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00156,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:37,11:35,Hadir,0,4.97,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00157,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-16,Jumat,2026-01,Genap 2025/2026,07:00,11:34,Hadir,0,4.57,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00158,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-16,Jumat,2026-01,Genap 2025/2026,07:33,11:44,Terlambat,33,4.18,Ruang Guru,Mobile GPS,Perlu Verifikasi,Terlambat 33 menit
+ABS00159,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-16,Jumat,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00160,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:59,11:33,Hadir,0,4.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00161,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:40,11:35,Hadir,0,4.92,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00162,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:48,11:48,Hadir,0,5.0,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00163,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:42,11:38,Hadir,0,4.93,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00164,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-16,Jumat,2026-01,Genap 2025/2026,06:37,11:34,Hadir,0,4.95,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00165,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-16,Jumat,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00166,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:39,12:37,Hadir,0,5.97,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00167,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-17,Sabtu,2026-01,Genap 2025/2026,07:55,12:44,Terlambat,55,4.82,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 55 menit
+ABS00168,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-17,Sabtu,2026-01,Genap 2025/2026,07:34,12:44,Terlambat,34,5.17,Ruang Guru,Mobile GPS,Valid,Terlambat 34 menit
+ABS00169,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-17,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00170,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:58,12:40,Hadir,0,5.7,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00171,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:56,12:21,Hadir,0,5.42,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00172,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-17,Sabtu,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00173,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:55,12:48,Hadir,0,5.88,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00174,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-17,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00175,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:50,12:42,Hadir,0,5.87,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00176,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:40,12:41,Hadir,0,6.02,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00177,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:47,12:55,Hadir,0,6.13,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00178,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:45,12:27,Hadir,0,5.7,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00179,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-17,Sabtu,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00180,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-17,Sabtu,2026-01,Genap 2025/2026,06:54,12:51,Hadir,0,5.95,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00181,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-19,Senin,2026-01,Genap 2025/2026,06:52,13:58,Hadir,0,7.1,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00182,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-19,Senin,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00183,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-19,Senin,2026-01,Genap 2025/2026,06:42,14:00,Hadir,0,7.3,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00184,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-19,Senin,2026-01,Genap 2025/2026,06:37,14:04,Hadir,0,7.45,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00185,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-19,Senin,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00186,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-19,Senin,2026-01,Genap 2025/2026,06:57,14:08,Hadir,0,7.18,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00187,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-19,Senin,2026-01,Genap 2025/2026,06:50,14:20,Hadir,0,7.5,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00188,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-19,Senin,2026-01,Genap 2025/2026,06:41,14:22,Hadir,0,7.68,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00189,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-19,Senin,2026-01,Genap 2025/2026,06:43,14:16,Hadir,0,7.55,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00190,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-19,Senin,2026-01,Genap 2025/2026,06:35,14:08,Hadir,0,7.55,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00191,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-19,Senin,2026-01,Genap 2025/2026,06:56,14:21,Hadir,0,7.42,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00192,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-19,Senin,2026-01,Genap 2025/2026,07:27,14:16,Terlambat,27,6.82,Ruang Guru,Mobile GPS,Valid,Terlambat 27 menit
+ABS00193,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-19,Senin,2026-01,Genap 2025/2026,06:41,14:05,Hadir,0,7.4,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00194,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-19,Senin,2026-01,Genap 2025/2026,06:48,13:52,Hadir,0,7.07,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00195,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-19,Senin,2026-01,Genap 2025/2026,07:00,14:14,Hadir,0,7.23,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00196,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:55,13:59,Hadir,0,7.07,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00197,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:53,14:11,Hadir,0,7.3,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00198,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-20,Selasa,2026-01,Genap 2025/2026,07:34,13:55,Terlambat,34,6.35,Ruang Guru,Mobile GPS,Valid,Terlambat 34 menit
+ABS00199,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:37,14:20,Hadir,0,7.72,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00200,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-20,Selasa,2026-01,Genap 2025/2026,07:49,14:20,Terlambat,49,6.52,Ruang Guru,Mobile GPS,Valid,Terlambat 49 menit
+ABS00201,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-20,Selasa,2026-01,Genap 2025/2026,07:29,14:15,Terlambat,29,6.77,Kantor TU,QR Code,Valid,Terlambat 29 menit
+ABS00202,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-20,Selasa,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00203,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:44,14:04,Hadir,0,7.33,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00204,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:59,13:56,Hadir,0,6.95,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00205,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:35,13:52,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00206,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:46,14:17,Hadir,0,7.52,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00207,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:56,14:01,Hadir,0,7.08,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00208,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:47,14:05,Hadir,0,7.3,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00209,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-20,Selasa,2026-01,Genap 2025/2026,06:49,14:06,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00210,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-20,Selasa,2026-01,Genap 2025/2026,07:00,14:19,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00211,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-21,Rabu,2026-01,Genap 2025/2026,07:09,14:23,Terlambat,9,7.23,Kantor TU,Mobile GPS,Perlu Verifikasi,Terlambat 9 menit
+ABS00212,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-21,Rabu,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00213,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:44,14:02,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00214,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-21,Rabu,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00215,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:57,14:08,Hadir,0,7.18,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00216,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:35,13:53,Hadir,0,7.3,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00217,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-21,Rabu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00218,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-21,Rabu,2026-01,Genap 2025/2026,07:27,14:09,Terlambat,27,6.7,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 27 menit
+ABS00219,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:59,13:58,Hadir,0,6.98,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00220,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:44,14:18,Hadir,0,7.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00221,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:37,14:08,Hadir,0,7.52,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00222,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:39,14:24,Hadir,0,7.75,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00223,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-21,Rabu,2026-01,Genap 2025/2026,07:22,14:05,Terlambat,22,6.72,Ruang Guru,Mobile GPS,Valid,Terlambat 22 menit
+ABS00224,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-21,Rabu,2026-01,Genap 2025/2026,07:23,14:16,Terlambat,23,6.88,Ruang Guru,Manual Admin,Valid,Terlambat 23 menit
+ABS00225,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-21,Rabu,2026-01,Genap 2025/2026,06:42,14:15,Hadir,0,7.55,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00226,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-22,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00227,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:56,14:06,Hadir,0,7.17,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00228,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:38,14:04,Hadir,0,7.43,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00229,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:52,14:10,Hadir,0,7.3,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00230,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-22,Kamis,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00231,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-22,Kamis,2026-01,Genap 2025/2026,07:31,14:02,Terlambat,31,6.52,Kantor TU,Mobile GPS,Valid,Terlambat 31 menit
+ABS00232,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-22,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00233,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:49,14:13,Hadir,0,7.4,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00234,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:52,14:16,Hadir,0,7.4,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00235,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:48,13:56,Hadir,0,7.13,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00236,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:43,13:52,Hadir,0,7.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00237,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:42,14:13,Hadir,0,7.52,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00238,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:55,14:12,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00239,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:38,14:19,Hadir,0,7.68,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00240,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-22,Kamis,2026-01,Genap 2025/2026,06:54,13:51,Hadir,0,6.95,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00241,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:39,11:33,Hadir,0,4.9,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00242,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:41,11:34,Hadir,0,4.88,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00243,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:54,11:20,Hadir,0,4.43,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00244,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:52,11:36,Hadir,0,4.73,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00245,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-23,Jumat,2026-01,Genap 2025/2026,07:06,11:33,Terlambat,6,4.45,Gerbang Sekolah,QR Code,Valid,Terlambat 6 menit
+ABS00246,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-23,Jumat,2026-01,Genap 2025/2026,07:06,11:36,Terlambat,6,4.5,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 6 menit
+ABS00247,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:58,11:24,Hadir,0,4.43,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00248,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:38,11:48,Hadir,0,5.17,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00249,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-23,Jumat,2026-01,Genap 2025/2026,07:00,11:53,Hadir,0,4.88,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00250,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:36,11:50,Hadir,0,5.23,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00251,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:50,11:48,Hadir,0,4.97,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00252,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:39,11:24,Hadir,0,4.75,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00253,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:52,11:40,Hadir,0,4.8,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00254,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:49,11:52,Hadir,0,5.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00255,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-23,Jumat,2026-01,Genap 2025/2026,06:38,11:55,Hadir,0,5.28,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00256,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:42,12:46,Hadir,0,6.07,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00257,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:58,12:26,Hadir,0,5.47,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00258,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:46,12:29,Hadir,0,5.72,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00259,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:37,12:25,Hadir,0,5.8,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00260,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-24,Sabtu,2026-01,Genap 2025/2026,07:00,12:28,Hadir,0,5.47,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00261,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:52,12:41,Hadir,0,5.82,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00262,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:56,12:47,Hadir,0,5.85,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00263,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-24,Sabtu,2026-01,Genap 2025/2026,07:23,12:44,Terlambat,23,5.35,Kantor TU,Mobile GPS,Valid,Terlambat 23 menit
+ABS00264,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:50,12:34,Hadir,0,5.73,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00265,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-24,Sabtu,2026-01,Genap 2025/2026,07:28,12:32,Terlambat,28,5.07,Ruang Guru,QR Code,Valid,Terlambat 28 menit
+ABS00266,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:59,12:55,Hadir,0,5.93,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00267,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:43,12:21,Hadir,0,5.63,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00268,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:45,12:42,Hadir,0,5.95,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00269,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:47,12:24,Hadir,0,5.62,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00270,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-24,Sabtu,2026-01,Genap 2025/2026,06:37,12:53,Hadir,0,6.27,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00271,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-26,Senin,2026-01,Genap 2025/2026,06:40,14:13,Hadir,0,7.55,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00272,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-26,Senin,2026-01,Genap 2025/2026,06:53,13:55,Hadir,0,7.03,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00273,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-26,Senin,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00274,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-26,Senin,2026-01,Genap 2025/2026,06:56,14:17,Hadir,0,7.35,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00275,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-26,Senin,2026-01,Genap 2025/2026,06:41,14:22,Hadir,0,7.68,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00276,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-26,Senin,2026-01,Genap 2025/2026,06:56,14:21,Hadir,0,7.42,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00277,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-26,Senin,2026-01,Genap 2025/2026,06:47,13:53,Hadir,0,7.1,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00278,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-26,Senin,2026-01,Genap 2025/2026,06:59,13:58,Hadir,0,6.98,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00279,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-26,Senin,2026-01,Genap 2025/2026,06:35,14:21,Hadir,0,7.77,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00280,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-26,Senin,2026-01,Genap 2025/2026,06:52,14:04,Hadir,0,7.2,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00281,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-26,Senin,2026-01,Genap 2025/2026,06:37,14:15,Hadir,0,7.63,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00282,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-26,Senin,2026-01,Genap 2025/2026,07:34,13:59,Terlambat,34,6.42,Gerbang Sekolah,Mobile GPS,Perlu Verifikasi,Terlambat 34 menit
+ABS00283,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-26,Senin,2026-01,Genap 2025/2026,06:55,14:16,Hadir,0,7.35,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00284,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-26,Senin,2026-01,Genap 2025/2026,06:45,14:00,Hadir,0,7.25,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00285,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-26,Senin,2026-01,Genap 2025/2026,06:57,14:13,Hadir,0,7.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00286,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:53,14:15,Hadir,0,7.37,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00287,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:58,14:11,Hadir,0,7.22,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00288,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:55,13:57,Hadir,0,7.03,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00289,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:46,14:12,Hadir,0,7.43,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00290,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:42,13:56,Hadir,0,7.23,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00291,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:39,13:54,Hadir,0,7.25,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00292,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:59,14:18,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00293,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:54,14:10,Hadir,0,7.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00294,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-27,Selasa,2026-01,Genap 2025/2026,07:33,13:59,Terlambat,33,6.43,Kantor TU,Mobile GPS,Valid,Terlambat 33 menit
+ABS00295,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:46,14:22,Hadir,0,7.6,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00296,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:36,14:13,Hadir,0,7.62,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00297,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-27,Selasa,2026-01,Genap 2025/2026,07:10,14:27,Terlambat,10,7.28,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 10 menit
+ABS00298,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:49,14:02,Hadir,0,7.22,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00299,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:36,14:18,Hadir,0,7.7,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00300,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-27,Selasa,2026-01,Genap 2025/2026,06:37,14:22,Hadir,0,7.75,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00301,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:49,14:18,Hadir,0,7.48,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00302,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:46,14:08,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00303,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:36,14:11,Hadir,0,7.58,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00304,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:47,14:08,Hadir,0,7.35,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00305,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:54,13:59,Hadir,0,7.08,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00306,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:46,14:09,Hadir,0,7.38,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00307,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-28,Rabu,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00308,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:45,13:58,Hadir,0,7.22,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00309,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:51,13:55,Hadir,0,7.07,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00310,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:35,14:13,Hadir,0,7.63,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00311,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:59,14:21,Hadir,0,7.37,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00312,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:44,13:56,Hadir,0,7.2,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00313,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:51,13:52,Hadir,0,7.02,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00314,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-28,Rabu,2026-01,Genap 2025/2026,06:47,13:59,Hadir,0,7.2,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00315,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-28,Rabu,2026-01,Genap 2025/2026,07:00,14:00,Hadir,0,7.0,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00316,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:56,14:05,Hadir,0,7.15,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00317,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-29,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00318,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-29,Kamis,2026-01,Genap 2025/2026,07:00,14:20,Hadir,0,7.33,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00319,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-29,Kamis,2026-01,Genap 2025/2026,07:41,14:23,Terlambat,41,6.7,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 41 menit
+ABS00320,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:48,14:00,Hadir,0,7.2,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00321,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-29,Kamis,2026-01,Genap 2025/2026,07:21,13:58,Terlambat,21,6.62,Kantor TU,Mobile GPS,Valid,Terlambat 21 menit
+ABS00322,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-29,Kamis,2026-01,Genap 2025/2026,07:50,14:28,Terlambat,50,6.63,Kantor TU,Manual Admin,Perlu Verifikasi,Terlambat 50 menit
+ABS00323,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:51,13:59,Hadir,0,7.13,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00324,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-29,Kamis,2026-01,Genap 2025/2026,07:19,14:23,Terlambat,19,7.07,Gerbang Sekolah,Manual Admin,Perlu Verifikasi,Terlambat 19 menit
+ABS00325,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-29,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00326,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:35,14:10,Hadir,0,7.58,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00327,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-29,Kamis,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00328,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:39,14:20,Hadir,0,7.68,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00329,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:35,14:06,Hadir,0,7.52,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00330,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-29,Kamis,2026-01,Genap 2025/2026,06:58,14:23,Hadir,0,7.42,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00331,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:38,11:23,Hadir,0,4.75,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00332,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:49,11:24,Hadir,0,4.58,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00333,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:35,11:52,Hadir,0,5.28,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00334,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:48,11:20,Hadir,0,4.53,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00335,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:40,11:25,Hadir,0,4.75,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00336,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:51,11:54,Hadir,0,5.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00337,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:47,11:50,Hadir,0,5.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00338,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:43,11:21,Hadir,0,4.63,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00339,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:58,11:26,Hadir,0,4.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00340,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:39,11:22,Hadir,0,4.72,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00341,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:40,11:49,Hadir,0,5.15,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00342,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-30,Jumat,2026-01,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00343,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-30,Jumat,2026-01,Genap 2025/2026,07:34,11:27,Terlambat,34,3.88,Gerbang Sekolah,QR Code,Valid,Terlambat 34 menit
+ABS00344,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:45,11:39,Hadir,0,4.9,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00345,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-30,Jumat,2026-01,Genap 2025/2026,06:36,11:32,Hadir,0,4.93,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00346,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:45,12:37,Hadir,0,5.87,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00347,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:47,12:48,Hadir,0,6.02,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00348,G003,Budi Santoso,L,Guru Mapel,IPA,2026-01-31,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00349,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-01-31,Sabtu,2026-01,Genap 2025/2026,07:00,12:53,Hadir,0,5.88,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00350,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:37,12:47,Hadir,0,6.17,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00351,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:45,12:26,Hadir,0,5.68,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00352,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:49,12:47,Hadir,0,5.97,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00353,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:36,12:42,Hadir,0,6.1,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00354,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-01-31,Sabtu,2026-01,Genap 2025/2026,07:00,12:23,Hadir,0,5.38,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00355,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:51,12:30,Hadir,0,5.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00356,G011,Sri Wahyuni,P,Guru BK,BK,2026-01-31,Sabtu,2026-01,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00357,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-01-31,Sabtu,2026-01,Genap 2025/2026,07:20,12:48,Terlambat,20,5.47,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 20 menit
+ABS00358,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-01-31,Sabtu,2026-01,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00359,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:51,12:43,Hadir,0,5.87,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00360,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-01-31,Sabtu,2026-01,Genap 2025/2026,06:38,12:21,Hadir,0,5.72,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00361,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-02,Senin,2026-02,Genap 2025/2026,06:52,13:57,Hadir,0,7.08,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00362,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-02,Senin,2026-02,Genap 2025/2026,06:41,14:08,Hadir,0,7.45,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00363,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-02,Senin,2026-02,Genap 2025/2026,06:39,13:54,Hadir,0,7.25,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00364,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-02,Senin,2026-02,Genap 2025/2026,06:37,14:10,Hadir,0,7.55,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00365,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-02,Senin,2026-02,Genap 2025/2026,06:52,14:08,Hadir,0,7.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00366,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-02,Senin,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00367,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-02,Senin,2026-02,Genap 2025/2026,06:38,14:02,Hadir,0,7.4,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00368,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-02,Senin,2026-02,Genap 2025/2026,07:06,14:18,Terlambat,6,7.2,Gerbang Sekolah,QR Code,Valid,Terlambat 6 menit
+ABS00369,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-02,Senin,2026-02,Genap 2025/2026,06:37,13:54,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00370,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-02,Senin,2026-02,Genap 2025/2026,06:51,14:16,Hadir,0,7.42,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00371,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-02,Senin,2026-02,Genap 2025/2026,06:45,13:54,Hadir,0,7.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00372,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-02,Senin,2026-02,Genap 2025/2026,06:39,14:25,Hadir,0,7.77,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00373,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-02,Senin,2026-02,Genap 2025/2026,06:39,14:17,Hadir,0,7.63,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00374,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-02,Senin,2026-02,Genap 2025/2026,06:51,13:59,Hadir,0,7.13,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00375,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-02,Senin,2026-02,Genap 2025/2026,06:57,14:04,Hadir,0,7.12,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00376,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:37,14:06,Hadir,0,7.48,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00377,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:55,14:09,Hadir,0,7.23,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00378,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:40,13:59,Hadir,0,7.32,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00379,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:54,14:11,Hadir,0,7.28,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00380,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-03,Selasa,2026-02,Genap 2025/2026,07:06,14:00,Terlambat,6,6.9,Kantor TU,Mobile GPS,Valid,Terlambat 6 menit
+ABS00381,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:41,14:16,Hadir,0,7.58,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00382,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:55,14:24,Hadir,0,7.48,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00383,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-03,Selasa,2026-02,Genap 2025/2026,07:00,14:15,Hadir,0,7.25,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00384,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:40,14:18,Hadir,0,7.63,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00385,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:54,13:59,Hadir,0,7.08,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00386,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:46,14:15,Hadir,0,7.48,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00387,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:38,14:10,Hadir,0,7.53,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00388,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:42,13:59,Hadir,0,7.28,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00389,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:54,14:16,Hadir,0,7.37,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00390,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-03,Selasa,2026-02,Genap 2025/2026,06:53,14:10,Hadir,0,7.28,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00391,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:51,14:19,Hadir,0,7.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00392,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:37,14:15,Hadir,0,7.63,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00393,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:46,13:53,Hadir,0,7.12,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00394,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:55,14:20,Hadir,0,7.42,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00395,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:48,13:58,Hadir,0,7.17,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00396,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-04,Rabu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00397,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:52,14:02,Hadir,0,7.17,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00398,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:51,14:18,Hadir,0,7.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00399,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:54,13:57,Hadir,0,7.05,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00400,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-04,Rabu,2026-02,Genap 2025/2026,07:00,14:11,Hadir,0,7.18,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00401,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:41,14:22,Hadir,0,7.68,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00402,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:39,14:11,Hadir,0,7.53,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00403,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-04,Rabu,2026-02,Genap 2025/2026,07:43,14:27,Terlambat,43,6.73,Kantor TU,Mobile GPS,Valid,Terlambat 43 menit
+ABS00404,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-04,Rabu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00405,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-04,Rabu,2026-02,Genap 2025/2026,06:57,14:09,Hadir,0,7.2,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00406,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:56,13:57,Hadir,0,7.02,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00407,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-05,Kamis,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00408,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:59,14:04,Hadir,0,7.08,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00409,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:51,14:14,Hadir,0,7.38,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00410,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:53,13:57,Hadir,0,7.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00411,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:39,14:16,Hadir,0,7.62,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00412,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:54,14:20,Hadir,0,7.43,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00413,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-05,Kamis,2026-02,Genap 2025/2026,07:50,14:03,Terlambat,50,6.22,Kantor TU,QR Code,Valid,Terlambat 50 menit
+ABS00414,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:47,14:10,Hadir,0,7.38,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00415,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-05,Kamis,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00416,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-05,Kamis,2026-02,Genap 2025/2026,07:00,14:06,Hadir,0,7.1,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00417,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:43,14:25,Hadir,0,7.7,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00418,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:57,14:03,Hadir,0,7.1,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00419,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-05,Kamis,2026-02,Genap 2025/2026,06:46,14:25,Hadir,0,7.65,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00420,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-05,Kamis,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00421,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:47,11:42,Hadir,0,4.92,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00422,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-06,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00423,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:58,11:50,Hadir,0,4.87,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00424,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:52,11:37,Hadir,0,4.75,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00425,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:42,11:35,Hadir,0,4.88,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00426,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:42,11:23,Hadir,0,4.68,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00427,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:38,11:28,Hadir,0,4.83,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00428,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:40,11:46,Hadir,0,5.1,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00429,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:41,11:38,Hadir,0,4.95,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00430,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:59,11:25,Hadir,0,4.43,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00431,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:58,11:22,Hadir,0,4.4,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00432,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-06,Jumat,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00433,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-06,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00434,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:44,11:22,Hadir,0,4.63,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00435,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-06,Jumat,2026-02,Genap 2025/2026,06:45,11:38,Hadir,0,4.88,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00436,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:50,12:28,Hadir,0,5.63,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00437,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-07,Sabtu,2026-02,Genap 2025/2026,07:12,12:46,Terlambat,12,5.57,Ruang Guru,Mobile GPS,Valid,Terlambat 12 menit
+ABS00438,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:35,12:41,Hadir,0,6.1,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00439,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:41,12:31,Hadir,0,5.83,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00440,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:48,12:52,Hadir,0,6.07,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00441,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:40,12:28,Hadir,0,5.8,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00442,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:47,12:35,Hadir,0,5.8,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00443,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:44,12:20,Hadir,0,5.6,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00444,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:36,12:27,Hadir,0,5.85,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00445,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:51,12:39,Hadir,0,5.8,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00446,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:44,12:43,Hadir,0,5.98,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00447,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:50,12:29,Hadir,0,5.65,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00448,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-07,Sabtu,2026-02,Genap 2025/2026,06:57,12:55,Hadir,0,5.97,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00449,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-07,Sabtu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00450,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-07,Sabtu,2026-02,Genap 2025/2026,07:00,12:25,Hadir,0,5.42,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00451,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-09,Senin,2026-02,Genap 2025/2026,06:37,13:57,Hadir,0,7.33,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00452,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-09,Senin,2026-02,Genap 2025/2026,06:41,14:24,Hadir,0,7.72,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00453,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-09,Senin,2026-02,Genap 2025/2026,06:49,13:57,Hadir,0,7.13,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00454,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-09,Senin,2026-02,Genap 2025/2026,06:37,14:22,Hadir,0,7.75,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00455,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-09,Senin,2026-02,Genap 2025/2026,06:51,14:16,Hadir,0,7.42,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00456,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-09,Senin,2026-02,Genap 2025/2026,06:56,14:09,Hadir,0,7.22,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00457,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-09,Senin,2026-02,Genap 2025/2026,06:35,14:03,Hadir,0,7.47,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00458,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-09,Senin,2026-02,Genap 2025/2026,06:57,13:54,Hadir,0,6.95,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00459,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-09,Senin,2026-02,Genap 2025/2026,06:37,14:20,Hadir,0,7.72,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00460,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-09,Senin,2026-02,Genap 2025/2026,06:39,14:16,Hadir,0,7.62,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00461,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-09,Senin,2026-02,Genap 2025/2026,06:47,14:14,Hadir,0,7.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00462,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-09,Senin,2026-02,Genap 2025/2026,06:39,14:12,Hadir,0,7.55,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00463,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-09,Senin,2026-02,Genap 2025/2026,06:39,14:04,Hadir,0,7.42,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00464,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-09,Senin,2026-02,Genap 2025/2026,07:34,14:29,Terlambat,34,6.92,Gerbang Sekolah,Manual Admin,Valid,Terlambat 34 menit
+ABS00465,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-09,Senin,2026-02,Genap 2025/2026,06:46,13:59,Hadir,0,7.22,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00466,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:36,14:16,Hadir,0,7.67,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00467,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:37,13:56,Hadir,0,7.32,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00468,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:57,13:53,Hadir,0,6.93,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00469,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:42,14:24,Hadir,0,7.7,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00470,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:44,14:04,Hadir,0,7.33,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00471,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-10,Selasa,2026-02,Genap 2025/2026,07:41,14:15,Terlambat,41,6.57,Kantor TU,Mobile GPS,Valid,Terlambat 41 menit
+ABS00472,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-10,Selasa,2026-02,Genap 2025/2026,07:31,14:14,Terlambat,31,6.72,Kantor TU,Mobile GPS,Valid,Terlambat 31 menit
+ABS00473,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:40,14:17,Hadir,0,7.62,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00474,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:55,14:14,Hadir,0,7.32,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00475,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-10,Selasa,2026-02,Genap 2025/2026,07:31,14:04,Terlambat,31,6.55,Ruang Guru,QR Code,Valid,Terlambat 31 menit
+ABS00476,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:42,14:09,Hadir,0,7.45,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00477,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-10,Selasa,2026-02,Genap 2025/2026,07:08,14:30,Terlambat,8,7.37,Gerbang Sekolah,QR Code,Valid,Terlambat 8 menit
+ABS00478,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:42,14:06,Hadir,0,7.4,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00479,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:49,14:13,Hadir,0,7.4,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00480,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-10,Selasa,2026-02,Genap 2025/2026,06:36,14:07,Hadir,0,7.52,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00481,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:37,14:02,Hadir,0,7.42,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00482,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-11,Rabu,2026-02,Genap 2025/2026,07:40,14:08,Terlambat,40,6.47,Kantor TU,QR Code,Valid,Terlambat 40 menit
+ABS00483,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-11,Rabu,2026-02,Genap 2025/2026,07:05,14:08,Terlambat,5,7.05,Ruang Guru,Mobile GPS,Perlu Verifikasi,Terlambat 5 menit
+ABS00484,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-11,Rabu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00485,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:42,14:25,Hadir,0,7.72,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00486,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:52,14:12,Hadir,0,7.33,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00487,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:50,14:19,Hadir,0,7.48,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00488,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:45,14:03,Hadir,0,7.3,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00489,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:42,13:59,Hadir,0,7.28,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00490,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:53,14:16,Hadir,0,7.38,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00491,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:47,14:05,Hadir,0,7.3,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00492,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:45,14:06,Hadir,0,7.35,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00493,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:55,14:21,Hadir,0,7.43,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00494,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:40,13:58,Hadir,0,7.3,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00495,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-11,Rabu,2026-02,Genap 2025/2026,06:52,13:53,Hadir,0,7.02,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00496,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:56,13:53,Hadir,0,6.95,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00497,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:55,14:04,Hadir,0,7.15,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00498,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:51,14:19,Hadir,0,7.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00499,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:54,14:20,Hadir,0,7.43,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00500,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:52,14:16,Hadir,0,7.4,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00501,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:52,14:08,Hadir,0,7.27,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00502,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-12,Kamis,2026-02,Genap 2025/2026,07:00,14:01,Hadir,0,7.02,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00503,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:42,14:02,Hadir,0,7.33,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00504,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:43,14:15,Hadir,0,7.53,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00505,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:42,14:04,Hadir,0,7.37,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00506,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:55,13:52,Hadir,0,6.95,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00507,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:50,13:53,Hadir,0,7.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00508,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:50,14:17,Hadir,0,7.45,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00509,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-12,Kamis,2026-02,Genap 2025/2026,06:38,14:23,Hadir,0,7.75,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00510,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-12,Kamis,2026-02,Genap 2025/2026,07:49,14:25,Terlambat,49,6.6,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 49 menit
+ABS00511,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-13,Jumat,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00512,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:45,11:21,Hadir,0,4.6,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00513,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-13,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00514,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:47,11:54,Hadir,0,5.12,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00515,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:57,11:25,Hadir,0,4.47,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00516,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:48,11:34,Hadir,0,4.77,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00517,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-13,Jumat,2026-02,Genap 2025/2026,07:44,11:50,Terlambat,44,4.1,Ruang Guru,Mobile GPS,Perlu Verifikasi,Terlambat 44 menit
+ABS00518,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:49,11:51,Hadir,0,5.03,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00519,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:48,11:31,Hadir,0,4.72,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00520,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:59,11:38,Hadir,0,4.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00521,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:43,11:29,Hadir,0,4.77,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00522,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:47,11:40,Hadir,0,4.88,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00523,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:44,11:48,Hadir,0,5.07,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00524,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:37,11:31,Hadir,0,4.9,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00525,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-13,Jumat,2026-02,Genap 2025/2026,06:48,11:26,Hadir,0,4.63,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00526,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:54,12:40,Hadir,0,5.77,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00527,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-14,Sabtu,2026-02,Genap 2025/2026,07:29,12:30,Terlambat,29,5.02,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 29 menit
+ABS00528,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:40,12:44,Hadir,0,6.07,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00529,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:50,12:29,Hadir,0,5.65,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00530,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:44,12:50,Hadir,0,6.1,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00531,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-14,Sabtu,2026-02,Genap 2025/2026,07:20,12:56,Terlambat,20,5.6,Ruang Guru,Mobile GPS,Valid,Terlambat 20 menit
+ABS00532,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:35,12:45,Hadir,0,6.17,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00533,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:45,12:48,Hadir,0,6.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00534,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:39,12:39,Hadir,0,6.0,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00535,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:45,12:31,Hadir,0,5.77,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00536,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-14,Sabtu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00537,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:47,12:43,Hadir,0,5.93,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00538,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:52,12:31,Hadir,0,5.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00539,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-14,Sabtu,2026-02,Genap 2025/2026,06:58,12:49,Hadir,0,5.85,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00540,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-14,Sabtu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00541,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-17,Selasa,2026-02,Genap 2025/2026,07:00,14:16,Hadir,0,7.27,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00542,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:42,14:06,Hadir,0,7.4,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00543,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:47,13:54,Hadir,0,7.12,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00544,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:47,14:24,Hadir,0,7.62,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00545,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:36,14:13,Hadir,0,7.62,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00546,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:37,13:56,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00547,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:40,13:52,Hadir,0,7.2,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00548,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:47,14:11,Hadir,0,7.4,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00549,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-17,Selasa,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00550,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:53,14:04,Hadir,0,7.18,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00551,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:56,14:22,Hadir,0,7.43,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00552,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:44,14:16,Hadir,0,7.53,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00553,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-17,Selasa,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00554,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-17,Selasa,2026-02,Genap 2025/2026,07:00,14:03,Hadir,0,7.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00555,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-17,Selasa,2026-02,Genap 2025/2026,06:49,14:18,Hadir,0,7.48,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00556,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:57,13:57,Hadir,0,7.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00557,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:56,14:00,Hadir,0,7.07,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00558,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-18,Rabu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00559,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:49,14:04,Hadir,0,7.25,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00560,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-18,Rabu,2026-02,Genap 2025/2026,07:45,14:22,Terlambat,45,6.62,Kantor TU,Mobile GPS,Valid,Terlambat 45 menit
+ABS00561,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-18,Rabu,2026-02,Genap 2025/2026,07:32,14:19,Terlambat,32,6.78,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 32 menit
+ABS00562,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-18,Rabu,2026-02,Genap 2025/2026,07:00,13:54,Hadir,0,6.9,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00563,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:45,14:02,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00564,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:50,14:23,Hadir,0,7.55,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00565,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-18,Rabu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00566,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:56,14:09,Hadir,0,7.22,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00567,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-18,Rabu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00568,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:40,14:13,Hadir,0,7.55,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00569,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:54,13:58,Hadir,0,7.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00570,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-18,Rabu,2026-02,Genap 2025/2026,06:55,14:24,Hadir,0,7.48,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00571,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:40,14:25,Hadir,0,7.75,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00572,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:45,14:18,Hadir,0,7.55,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00573,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:50,13:58,Hadir,0,7.13,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00574,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:51,14:21,Hadir,0,7.5,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00575,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:49,14:21,Hadir,0,7.53,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00576,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:59,14:04,Hadir,0,7.08,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00577,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:44,14:00,Hadir,0,7.27,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00578,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-19,Kamis,2026-02,Genap 2025/2026,07:54,14:26,Terlambat,54,6.53,Kantor TU,QR Code,Valid,Terlambat 54 menit
+ABS00579,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:52,14:13,Hadir,0,7.35,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00580,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:49,14:24,Hadir,0,7.58,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00581,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:55,14:05,Hadir,0,7.17,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00582,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:46,13:55,Hadir,0,7.15,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00583,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-19,Kamis,2026-02,Genap 2025/2026,06:42,14:03,Hadir,0,7.35,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00584,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-19,Kamis,2026-02,Genap 2025/2026,07:50,14:22,Terlambat,50,6.53,Kantor TU,QR Code,Valid,Terlambat 50 menit
+ABS00585,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-19,Kamis,2026-02,Genap 2025/2026,07:00,13:53,Hadir,0,6.88,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00586,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:52,11:30,Hadir,0,4.63,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00587,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:53,11:37,Hadir,0,4.73,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00588,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-20,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00589,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-20,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00590,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:57,11:40,Hadir,0,4.72,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00591,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-20,Jumat,2026-02,Genap 2025/2026,07:14,11:42,Terlambat,14,4.47,Kantor TU,Mobile GPS,Valid,Terlambat 14 menit
+ABS00592,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:59,11:25,Hadir,0,4.43,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00593,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:46,11:49,Hadir,0,5.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00594,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-20,Jumat,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00595,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:37,11:54,Hadir,0,5.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00596,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:50,11:37,Hadir,0,4.78,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00597,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:53,11:28,Hadir,0,4.58,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00598,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:56,11:23,Hadir,0,4.45,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00599,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:49,11:21,Hadir,0,4.53,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00600,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-20,Jumat,2026-02,Genap 2025/2026,06:35,11:47,Hadir,0,5.2,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00601,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:55,12:39,Hadir,0,5.73,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00602,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:46,12:36,Hadir,0,5.83,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00603,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:40,12:23,Hadir,0,5.72,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00604,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:59,12:34,Hadir,0,5.58,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00605,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:35,12:33,Hadir,0,5.97,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00606,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:51,12:48,Hadir,0,5.95,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00607,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:38,12:47,Hadir,0,6.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00608,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:47,12:25,Hadir,0,5.63,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00609,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:46,12:39,Hadir,0,5.88,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00610,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:56,12:29,Hadir,0,5.55,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00611,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:55,12:30,Hadir,0,5.58,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00612,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:58,12:29,Hadir,0,5.52,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00613,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-21,Sabtu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00614,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:38,12:44,Hadir,0,6.1,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00615,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-21,Sabtu,2026-02,Genap 2025/2026,06:39,12:35,Hadir,0,5.93,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00616,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-23,Senin,2026-02,Genap 2025/2026,06:54,14:08,Hadir,0,7.23,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00617,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-23,Senin,2026-02,Genap 2025/2026,06:56,14:09,Hadir,0,7.22,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00618,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-23,Senin,2026-02,Genap 2025/2026,06:58,14:15,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00619,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-23,Senin,2026-02,Genap 2025/2026,07:00,14:05,Hadir,0,7.08,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00620,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-23,Senin,2026-02,Genap 2025/2026,06:55,13:54,Hadir,0,6.98,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00621,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-23,Senin,2026-02,Genap 2025/2026,06:45,13:58,Hadir,0,7.22,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00622,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-23,Senin,2026-02,Genap 2025/2026,06:52,14:01,Hadir,0,7.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00623,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-23,Senin,2026-02,Genap 2025/2026,07:09,13:55,Terlambat,9,6.77,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 9 menit
+ABS00624,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-23,Senin,2026-02,Genap 2025/2026,06:47,14:22,Hadir,0,7.58,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00625,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-23,Senin,2026-02,Genap 2025/2026,06:48,14:17,Hadir,0,7.48,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00626,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-23,Senin,2026-02,Genap 2025/2026,06:52,13:59,Hadir,0,7.12,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00627,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-23,Senin,2026-02,Genap 2025/2026,06:41,13:59,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00628,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-23,Senin,2026-02,Genap 2025/2026,06:59,13:54,Hadir,0,6.92,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00629,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-23,Senin,2026-02,Genap 2025/2026,06:42,13:53,Hadir,0,7.18,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00630,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-23,Senin,2026-02,Genap 2025/2026,06:54,13:53,Hadir,0,6.98,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00631,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:40,13:57,Hadir,0,7.28,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00632,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:40,14:21,Hadir,0,7.68,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00633,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-24,Selasa,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00634,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:43,13:57,Hadir,0,7.23,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00635,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:48,14:07,Hadir,0,7.32,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00636,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:53,13:54,Hadir,0,7.02,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00637,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:50,14:00,Hadir,0,7.17,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00638,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:53,13:57,Hadir,0,7.07,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00639,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:35,14:05,Hadir,0,7.5,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00640,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:39,14:01,Hadir,0,7.37,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00641,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-24,Selasa,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00642,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-24,Selasa,2026-02,Genap 2025/2026,07:20,14:21,Terlambat,20,7.02,Ruang Guru,Mobile GPS,Perlu Verifikasi,Terlambat 20 menit
+ABS00643,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-24,Selasa,2026-02,Genap 2025/2026,06:38,14:22,Hadir,0,7.73,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00644,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-24,Selasa,2026-02,Genap 2025/2026,07:00,14:23,Hadir,0,7.38,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00645,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-24,Selasa,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00646,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:52,14:19,Hadir,0,7.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00647,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-25,Rabu,2026-02,Genap 2025/2026,07:00,14:09,Hadir,0,7.15,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00648,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:53,14:21,Hadir,0,7.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00649,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-25,Rabu,2026-02,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00650,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:48,13:51,Hadir,0,7.05,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00651,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:57,13:50,Hadir,0,6.88,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00652,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-25,Rabu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00653,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:48,14:21,Hadir,0,7.55,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00654,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-25,Rabu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00655,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-25,Rabu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00656,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:38,14:22,Hadir,0,7.73,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00657,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:53,13:53,Hadir,0,7.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00658,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:43,14:10,Hadir,0,7.45,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00659,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-25,Rabu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00660,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-25,Rabu,2026-02,Genap 2025/2026,06:37,14:02,Hadir,0,7.42,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00661,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:38,14:00,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00662,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:52,14:12,Hadir,0,7.33,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00663,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-26,Kamis,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00664,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:56,14:09,Hadir,0,7.22,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00665,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-26,Kamis,2026-02,Genap 2025/2026,07:18,14:15,Terlambat,18,6.95,Kantor TU,Mobile GPS,Valid,Terlambat 18 menit
+ABS00666,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:36,14:09,Hadir,0,7.55,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00667,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:47,14:18,Hadir,0,7.52,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00668,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:49,13:56,Hadir,0,7.12,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00669,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-26,Kamis,2026-02,Genap 2025/2026,07:08,14:09,Terlambat,8,7.02,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 8 menit
+ABS00670,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-26,Kamis,2026-02,Genap 2025/2026,07:46,14:00,Terlambat,46,6.23,Ruang Guru,QR Code,Valid,Terlambat 46 menit
+ABS00671,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:37,14:02,Hadir,0,7.42,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00672,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-26,Kamis,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00673,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-26,Kamis,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00674,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:58,14:15,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00675,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-26,Kamis,2026-02,Genap 2025/2026,06:40,14:12,Hadir,0,7.53,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00676,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:49,11:29,Hadir,0,4.67,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00677,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:55,11:38,Hadir,0,4.72,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00678,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:37,11:37,Hadir,0,5.0,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00679,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-27,Jumat,2026-02,Genap 2025/2026,07:00,11:53,Hadir,0,4.88,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00680,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:47,11:42,Hadir,0,4.92,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00681,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:53,11:52,Hadir,0,4.98,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00682,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:45,11:34,Hadir,0,4.82,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00683,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:50,11:53,Hadir,0,5.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00684,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:40,11:26,Hadir,0,4.77,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00685,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-27,Jumat,2026-02,Genap 2025/2026,07:00,11:23,Hadir,0,4.38,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00686,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-27,Jumat,2026-02,Genap 2025/2026,07:00,11:44,Hadir,0,4.73,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00687,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:53,11:40,Hadir,0,4.78,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00688,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-27,Jumat,2026-02,Genap 2025/2026,07:42,11:26,Terlambat,42,3.73,Kantor TU,Mobile GPS,Valid,Terlambat 42 menit
+ABS00689,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:53,11:32,Hadir,0,4.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00690,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-27,Jumat,2026-02,Genap 2025/2026,06:40,11:51,Hadir,0,5.18,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00691,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:42,12:21,Hadir,0,5.65,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00692,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:54,12:32,Hadir,0,5.63,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00693,G003,Budi Santoso,L,Guru Mapel,IPA,2026-02-28,Sabtu,2026-02,Genap 2025/2026,07:25,12:28,Terlambat,25,5.05,Ruang Guru,QR Code,Valid,Terlambat 25 menit
+ABS00694,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:51,12:43,Hadir,0,5.87,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00695,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-02-28,Sabtu,2026-02,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00696,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:40,12:47,Hadir,0,6.12,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00697,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-02-28,Sabtu,2026-02,Genap 2025/2026,07:16,13:00,Terlambat,16,5.73,Ruang Guru,Mobile GPS,Valid,Terlambat 16 menit
+ABS00698,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-02-28,Sabtu,2026-02,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00699,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-02-28,Sabtu,2026-02,Genap 2025/2026,07:49,12:43,Terlambat,49,4.9,Ruang Guru,Mobile GPS,Valid,Terlambat 49 menit
+ABS00700,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:47,12:22,Hadir,0,5.58,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00701,G011,Sri Wahyuni,P,Guru BK,BK,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:54,12:34,Hadir,0,5.67,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00702,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:39,12:41,Hadir,0,6.03,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00703,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:45,12:30,Hadir,0,5.75,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00704,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:56,12:41,Hadir,0,5.75,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00705,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-02-28,Sabtu,2026-02,Genap 2025/2026,06:57,12:24,Hadir,0,5.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00706,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-02,Senin,2026-03,Genap 2025/2026,06:36,14:14,Hadir,0,7.63,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00707,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-02,Senin,2026-03,Genap 2025/2026,06:48,14:21,Hadir,0,7.55,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00708,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-02,Senin,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00709,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-02,Senin,2026-03,Genap 2025/2026,06:56,14:04,Hadir,0,7.13,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00710,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-02,Senin,2026-03,Genap 2025/2026,06:36,14:08,Hadir,0,7.53,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00711,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-02,Senin,2026-03,Genap 2025/2026,06:37,14:11,Hadir,0,7.57,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00712,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-02,Senin,2026-03,Genap 2025/2026,06:37,14:25,Hadir,0,7.8,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00713,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-02,Senin,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00714,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-02,Senin,2026-03,Genap 2025/2026,06:48,14:00,Hadir,0,7.2,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00715,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-02,Senin,2026-03,Genap 2025/2026,06:41,14:16,Hadir,0,7.58,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00716,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-02,Senin,2026-03,Genap 2025/2026,06:52,14:06,Hadir,0,7.23,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00717,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-02,Senin,2026-03,Genap 2025/2026,06:36,14:15,Hadir,0,7.65,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00718,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-02,Senin,2026-03,Genap 2025/2026,06:46,13:50,Hadir,0,7.07,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00719,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-02,Senin,2026-03,Genap 2025/2026,06:55,14:20,Hadir,0,7.42,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00720,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-02,Senin,2026-03,Genap 2025/2026,06:55,14:08,Hadir,0,7.22,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00721,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-03,Selasa,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00722,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:55,14:24,Hadir,0,7.48,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00723,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:46,14:01,Hadir,0,7.25,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00724,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:43,14:04,Hadir,0,7.35,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00725,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-03,Selasa,2026-03,Genap 2025/2026,07:53,14:01,Terlambat,53,6.13,Kantor TU,Mobile GPS,Valid,Terlambat 53 menit
+ABS00726,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:59,14:04,Hadir,0,7.08,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00727,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:48,14:24,Hadir,0,7.6,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00728,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:42,14:20,Hadir,0,7.63,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00729,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:57,13:52,Hadir,0,6.92,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00730,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:56,13:59,Hadir,0,7.05,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00731,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:40,14:03,Hadir,0,7.38,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00732,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-03,Selasa,2026-03,Genap 2025/2026,07:10,14:22,Terlambat,10,7.2,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 10 menit
+ABS00733,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-03,Selasa,2026-03,Genap 2025/2026,07:21,14:15,Terlambat,21,6.9,Gerbang Sekolah,QR Code,Perlu Verifikasi,Terlambat 21 menit
+ABS00734,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-03,Selasa,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00735,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-03,Selasa,2026-03,Genap 2025/2026,06:51,14:19,Hadir,0,7.47,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00736,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-04,Rabu,2026-03,Genap 2025/2026,07:44,14:28,Terlambat,44,6.73,Gerbang Sekolah,QR Code,Valid,Terlambat 44 menit
+ABS00737,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:53,13:56,Hadir,0,7.05,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00738,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-04,Rabu,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00739,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-04,Rabu,2026-03,Genap 2025/2026,07:21,14:19,Terlambat,21,6.97,Ruang Guru,QR Code,Valid,Terlambat 21 menit
+ABS00740,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:43,14:15,Hadir,0,7.53,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00741,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:47,13:52,Hadir,0,7.08,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00742,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:36,14:20,Hadir,0,7.73,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00743,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-04,Rabu,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00744,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:56,13:56,Hadir,0,7.0,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00745,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-04,Rabu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00746,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:37,14:02,Hadir,0,7.42,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00747,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:59,14:23,Hadir,0,7.4,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00748,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-04,Rabu,2026-03,Genap 2025/2026,07:15,13:59,Terlambat,15,6.73,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 15 menit
+ABS00749,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:51,13:51,Hadir,0,7.0,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00750,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-04,Rabu,2026-03,Genap 2025/2026,06:42,13:52,Hadir,0,7.17,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00751,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:43,14:13,Hadir,0,7.5,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00752,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-05,Kamis,2026-03,Genap 2025/2026,07:12,13:56,Terlambat,12,6.73,Kantor TU,Mobile GPS,Valid,Terlambat 12 menit
+ABS00753,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:50,14:25,Hadir,0,7.58,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00754,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:43,13:55,Hadir,0,7.2,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00755,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:53,14:03,Hadir,0,7.17,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00756,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-05,Kamis,2026-03,Genap 2025/2026,07:18,14:12,Terlambat,18,6.9,Kantor TU,Mobile GPS,Valid,Terlambat 18 menit
+ABS00757,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:39,14:01,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00758,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:54,14:09,Hadir,0,7.25,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00759,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:48,14:14,Hadir,0,7.43,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00760,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-05,Kamis,2026-03,Genap 2025/2026,07:34,14:14,Terlambat,34,6.67,Ruang Guru,Mobile GPS,Valid,Terlambat 34 menit
+ABS00761,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:35,14:22,Hadir,0,7.78,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00762,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-05,Kamis,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00763,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:38,14:20,Hadir,0,7.7,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00764,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:43,14:06,Hadir,0,7.38,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00765,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-05,Kamis,2026-03,Genap 2025/2026,06:39,14:23,Hadir,0,7.73,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00766,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-06,Jumat,2026-03,Genap 2025/2026,07:00,11:45,Hadir,0,4.75,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00767,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:35,11:51,Hadir,0,5.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00768,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-06,Jumat,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00769,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:57,11:32,Hadir,0,4.58,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00770,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:52,11:50,Hadir,0,4.97,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00771,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-06,Jumat,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00772,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-06,Jumat,2026-03,Genap 2025/2026,07:16,11:43,Terlambat,16,4.45,Kantor TU,QR Code,Valid,Terlambat 16 menit
+ABS00773,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:52,11:31,Hadir,0,4.65,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00774,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-06,Jumat,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00775,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:45,11:43,Hadir,0,4.97,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00776,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:38,11:50,Hadir,0,5.2,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00777,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:54,11:24,Hadir,0,4.5,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00778,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:56,11:44,Hadir,0,4.8,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00779,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-06,Jumat,2026-03,Genap 2025/2026,06:39,11:28,Hadir,0,4.82,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00780,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-06,Jumat,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00781,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:57,12:31,Hadir,0,5.57,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00782,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:40,12:40,Hadir,0,6.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00783,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:41,12:30,Hadir,0,5.82,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00784,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:59,12:25,Hadir,0,5.43,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00785,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:47,12:47,Hadir,0,6.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00786,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-07,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00787,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-07,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00788,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:42,12:42,Hadir,0,6.0,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00789,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:53,12:39,Hadir,0,5.77,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00790,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:44,12:49,Hadir,0,6.08,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00791,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:48,12:28,Hadir,0,5.67,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00792,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:41,12:30,Hadir,0,5.82,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00793,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-07,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00794,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:40,12:27,Hadir,0,5.78,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00795,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-07,Sabtu,2026-03,Genap 2025/2026,06:47,12:36,Hadir,0,5.82,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00796,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-09,Senin,2026-03,Genap 2025/2026,06:36,13:56,Hadir,0,7.33,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00797,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-09,Senin,2026-03,Genap 2025/2026,06:38,14:16,Hadir,0,7.63,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00798,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-09,Senin,2026-03,Genap 2025/2026,06:50,13:59,Hadir,0,7.15,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00799,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-09,Senin,2026-03,Genap 2025/2026,06:44,14:16,Hadir,0,7.53,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00800,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-09,Senin,2026-03,Genap 2025/2026,06:54,13:58,Hadir,0,7.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00801,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-09,Senin,2026-03,Genap 2025/2026,06:54,13:57,Hadir,0,7.05,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00802,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-09,Senin,2026-03,Genap 2025/2026,06:54,14:02,Hadir,0,7.13,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00803,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-09,Senin,2026-03,Genap 2025/2026,07:27,14:21,Terlambat,27,6.9,Kantor TU,Manual Admin,Valid,Terlambat 27 menit
+ABS00804,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-09,Senin,2026-03,Genap 2025/2026,06:57,14:20,Hadir,0,7.38,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00805,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-09,Senin,2026-03,Genap 2025/2026,06:37,13:57,Hadir,0,7.33,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00806,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-09,Senin,2026-03,Genap 2025/2026,06:37,14:22,Hadir,0,7.75,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00807,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-09,Senin,2026-03,Genap 2025/2026,06:43,14:04,Hadir,0,7.35,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00808,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-09,Senin,2026-03,Genap 2025/2026,06:36,13:56,Hadir,0,7.33,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00809,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-09,Senin,2026-03,Genap 2025/2026,07:28,14:15,Terlambat,28,6.78,Gerbang Sekolah,QR Code,Valid,Terlambat 28 menit
+ABS00810,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-09,Senin,2026-03,Genap 2025/2026,06:39,14:00,Hadir,0,7.35,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00811,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:43,13:55,Hadir,0,7.2,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00812,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:47,14:15,Hadir,0,7.47,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00813,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-10,Selasa,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS00814,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:57,13:53,Hadir,0,6.93,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00815,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-10,Selasa,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00816,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-10,Selasa,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00817,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:46,13:51,Hadir,0,7.08,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00818,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-10,Selasa,2026-03,Genap 2025/2026,07:13,14:25,Terlambat,13,7.2,Kantor TU,Manual Admin,Perlu Verifikasi,Terlambat 13 menit
+ABS00819,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:37,14:06,Hadir,0,7.48,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00820,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:56,14:23,Hadir,0,7.45,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00821,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:42,14:11,Hadir,0,7.48,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00822,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:38,14:17,Hadir,0,7.65,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00823,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:56,14:14,Hadir,0,7.3,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00824,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:54,13:53,Hadir,0,6.98,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00825,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-10,Selasa,2026-03,Genap 2025/2026,06:50,14:21,Hadir,0,7.52,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00826,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-11,Rabu,2026-03,Genap 2025/2026,07:25,14:10,Terlambat,25,6.75,Gerbang Sekolah,QR Code,Valid,Terlambat 25 menit
+ABS00827,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:55,14:14,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00828,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:49,14:18,Hadir,0,7.48,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00829,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:38,14:21,Hadir,0,7.72,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00830,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:48,13:52,Hadir,0,7.07,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00831,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-11,Rabu,2026-03,Genap 2025/2026,07:00,14:09,Hadir,0,7.15,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00832,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-11,Rabu,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00833,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:36,14:04,Hadir,0,7.47,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00834,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-11,Rabu,2026-03,Genap 2025/2026,07:44,14:25,Terlambat,44,6.68,Ruang Guru,Mobile GPS,Valid,Terlambat 44 menit
+ABS00835,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:59,14:04,Hadir,0,7.08,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00836,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-11,Rabu,2026-03,Genap 2025/2026,07:00,14:08,Hadir,0,7.13,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00837,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:36,14:00,Hadir,0,7.4,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00838,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:48,13:56,Hadir,0,7.13,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00839,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:47,14:03,Hadir,0,7.27,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00840,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-11,Rabu,2026-03,Genap 2025/2026,06:38,14:16,Hadir,0,7.63,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00841,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:53,13:57,Hadir,0,7.07,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00842,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:53,14:22,Hadir,0,7.48,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00843,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:58,13:53,Hadir,0,6.92,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00844,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:50,14:22,Hadir,0,7.53,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00845,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-12,Kamis,2026-03,Genap 2025/2026,07:16,14:03,Terlambat,16,6.78,Gerbang Sekolah,QR Code,Valid,Terlambat 16 menit
+ABS00846,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:51,14:14,Hadir,0,7.38,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00847,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:59,14:05,Hadir,0,7.1,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00848,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:49,13:58,Hadir,0,7.15,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00849,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:58,14:22,Hadir,0,7.4,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00850,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:45,14:25,Hadir,0,7.67,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00851,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:57,14:08,Hadir,0,7.18,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00852,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:57,14:01,Hadir,0,7.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00853,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:57,13:57,Hadir,0,7.0,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00854,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:53,14:16,Hadir,0,7.38,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00855,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-12,Kamis,2026-03,Genap 2025/2026,06:48,13:50,Hadir,0,7.03,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00856,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:36,11:23,Hadir,0,4.78,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00857,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:56,11:36,Hadir,0,4.67,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00858,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:44,11:33,Hadir,0,4.82,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00859,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:49,11:26,Hadir,0,4.62,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00860,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:42,11:55,Hadir,0,5.22,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00861,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-13,Jumat,2026-03,Genap 2025/2026,07:00,11:38,Hadir,0,4.63,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00862,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:47,11:46,Hadir,0,4.98,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00863,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-13,Jumat,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00864,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:59,11:48,Hadir,0,4.82,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00865,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-13,Jumat,2026-03,Genap 2025/2026,07:46,11:48,Terlambat,46,4.03,Kantor TU,QR Code,Valid,Terlambat 46 menit
+ABS00866,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:58,11:32,Hadir,0,4.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00867,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:37,11:31,Hadir,0,4.9,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00868,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-13,Jumat,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00869,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:40,11:36,Hadir,0,4.93,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00870,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-13,Jumat,2026-03,Genap 2025/2026,06:39,11:22,Hadir,0,4.72,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00871,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:59,12:39,Hadir,0,5.67,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00872,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:37,12:40,Hadir,0,6.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00873,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-14,Sabtu,2026-03,Genap 2025/2026,07:00,12:52,Hadir,0,5.87,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00874,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:37,12:42,Hadir,0,6.08,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00875,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:45,12:43,Hadir,0,5.97,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00876,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:52,12:20,Hadir,0,5.47,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00877,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:55,12:35,Hadir,0,5.67,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00878,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-14,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00879,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:35,12:53,Hadir,0,6.3,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00880,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-14,Sabtu,2026-03,Genap 2025/2026,07:37,12:53,Terlambat,37,5.27,Ruang Guru,Mobile GPS,Valid,Terlambat 37 menit
+ABS00881,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:51,12:25,Hadir,0,5.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00882,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-14,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS00883,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-14,Sabtu,2026-03,Genap 2025/2026,06:56,12:47,Hadir,0,5.85,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00884,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-14,Sabtu,2026-03,Genap 2025/2026,07:49,12:52,Terlambat,49,5.05,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 49 menit
+ABS00885,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-14,Sabtu,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00886,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-16,Senin,2026-03,Genap 2025/2026,06:37,13:53,Hadir,0,7.27,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00887,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-16,Senin,2026-03,Genap 2025/2026,06:53,14:04,Hadir,0,7.18,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00888,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-16,Senin,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00889,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-16,Senin,2026-03,Genap 2025/2026,06:56,13:57,Hadir,0,7.02,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00890,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-16,Senin,2026-03,Genap 2025/2026,06:37,13:52,Hadir,0,7.25,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00891,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-16,Senin,2026-03,Genap 2025/2026,06:51,13:56,Hadir,0,7.08,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00892,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-16,Senin,2026-03,Genap 2025/2026,06:37,14:08,Hadir,0,7.52,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00893,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-16,Senin,2026-03,Genap 2025/2026,07:47,13:56,Terlambat,47,6.15,Ruang Guru,Mobile GPS,Valid,Terlambat 47 menit
+ABS00894,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-16,Senin,2026-03,Genap 2025/2026,07:00,14:24,Hadir,0,7.4,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00895,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-16,Senin,2026-03,Genap 2025/2026,06:56,14:13,Hadir,0,7.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00896,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-16,Senin,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00897,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-16,Senin,2026-03,Genap 2025/2026,06:54,14:15,Hadir,0,7.35,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00898,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-16,Senin,2026-03,Genap 2025/2026,06:58,14:12,Hadir,0,7.23,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00899,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-16,Senin,2026-03,Genap 2025/2026,06:39,14:00,Hadir,0,7.35,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00900,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-16,Senin,2026-03,Genap 2025/2026,06:41,13:57,Hadir,0,7.27,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00901,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:59,14:25,Hadir,0,7.43,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00902,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:56,13:54,Hadir,0,6.97,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00903,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:50,14:11,Hadir,0,7.35,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00904,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:38,14:08,Hadir,0,7.5,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00905,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:49,14:11,Hadir,0,7.37,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00906,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:39,14:13,Hadir,0,7.57,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00907,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-17,Selasa,2026-03,Genap 2025/2026,07:25,14:10,Terlambat,25,6.75,Ruang Guru,Mobile GPS,Valid,Terlambat 25 menit
+ABS00908,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:46,13:58,Hadir,0,7.2,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00909,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:49,14:18,Hadir,0,7.48,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00910,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:38,14:01,Hadir,0,7.38,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00911,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:39,14:24,Hadir,0,7.75,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00912,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:37,13:54,Hadir,0,7.28,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00913,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-17,Selasa,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00914,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:36,14:25,Hadir,0,7.82,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00915,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-17,Selasa,2026-03,Genap 2025/2026,06:59,13:59,Hadir,0,7.0,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00916,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:53,14:08,Hadir,0,7.25,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00917,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:47,14:13,Hadir,0,7.43,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00918,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-18,Rabu,2026-03,Genap 2025/2026,07:00,14:00,Hadir,0,7.0,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00919,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:40,13:59,Hadir,0,7.32,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00920,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:36,14:04,Hadir,0,7.47,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00921,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-18,Rabu,2026-03,Genap 2025/2026,07:28,14:09,Terlambat,28,6.68,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 28 menit
+ABS00922,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:49,13:52,Hadir,0,7.05,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00923,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:57,14:23,Hadir,0,7.43,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00924,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:43,14:24,Hadir,0,7.68,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00925,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:46,13:54,Hadir,0,7.13,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00926,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:42,14:23,Hadir,0,7.68,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00927,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:50,13:50,Hadir,0,7.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00928,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:42,13:54,Hadir,0,7.2,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00929,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:40,14:00,Hadir,0,7.33,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00930,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-18,Rabu,2026-03,Genap 2025/2026,06:56,14:04,Hadir,0,7.13,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00931,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:50,11:50,Hadir,0,5.0,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00932,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:48,11:21,Hadir,0,4.55,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00933,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:40,11:28,Hadir,0,4.8,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00934,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:39,11:23,Hadir,0,4.73,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00935,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:47,11:21,Hadir,0,4.57,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00936,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-20,Jumat,2026-03,Genap 2025/2026,07:23,11:30,Terlambat,23,4.12,Kantor TU,QR Code,Valid,Terlambat 23 menit
+ABS00937,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:40,11:34,Hadir,0,4.9,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00938,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-20,Jumat,2026-03,Genap 2025/2026,07:42,11:36,Terlambat,42,3.9,Kantor TU,Mobile GPS,Valid,Terlambat 42 menit
+ABS00939,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:45,11:49,Hadir,0,5.07,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00940,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:47,11:28,Hadir,0,4.68,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00941,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:51,11:46,Hadir,0,4.92,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00942,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-20,Jumat,2026-03,Genap 2025/2026,07:35,11:27,Terlambat,35,3.87,Kantor TU,Mobile GPS,Perlu Verifikasi,Terlambat 35 menit
+ABS00943,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:56,11:28,Hadir,0,4.53,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00944,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-20,Jumat,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS00945,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-20,Jumat,2026-03,Genap 2025/2026,06:36,11:53,Hadir,0,5.28,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00946,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:47,12:42,Hadir,0,5.92,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00947,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:57,12:26,Hadir,0,5.48,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00948,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:42,12:25,Hadir,0,5.72,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00949,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:41,12:20,Hadir,0,5.65,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00950,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:38,12:53,Hadir,0,6.25,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00951,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-21,Sabtu,2026-03,Genap 2025/2026,07:00,12:40,Hadir,0,5.67,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00952,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:55,12:36,Hadir,0,5.68,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00953,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:46,12:37,Hadir,0,5.85,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00954,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-21,Sabtu,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00955,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:46,12:55,Hadir,0,6.15,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00956,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:53,12:42,Hadir,0,5.82,Ruang Guru,Manual Admin,Valid,Tepat waktu
+ABS00957,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-21,Sabtu,2026-03,Genap 2025/2026,07:47,12:32,Terlambat,47,4.75,Ruang Guru,QR Code,Valid,Terlambat 47 menit
+ABS00958,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:38,12:33,Hadir,0,5.92,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00959,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:54,12:23,Hadir,0,5.48,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00960,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-21,Sabtu,2026-03,Genap 2025/2026,06:37,12:29,Hadir,0,5.87,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00961,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-23,Senin,2026-03,Genap 2025/2026,06:37,14:06,Hadir,0,7.48,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00962,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-23,Senin,2026-03,Genap 2025/2026,06:58,14:14,Hadir,0,7.27,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00963,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-23,Senin,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS00964,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-23,Senin,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Dinas luar
+ABS00965,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-23,Senin,2026-03,Genap 2025/2026,06:51,14:08,Hadir,0,7.28,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00966,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-23,Senin,2026-03,Genap 2025/2026,06:57,14:04,Hadir,0,7.12,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00967,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-23,Senin,2026-03,Genap 2025/2026,06:42,13:50,Hadir,0,7.13,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00968,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-23,Senin,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00969,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-23,Senin,2026-03,Genap 2025/2026,06:47,14:02,Hadir,0,7.25,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00970,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-23,Senin,2026-03,Genap 2025/2026,06:37,14:25,Hadir,0,7.8,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00971,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-23,Senin,2026-03,Genap 2025/2026,06:46,14:12,Hadir,0,7.43,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00972,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-23,Senin,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00973,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-23,Senin,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin keperluan keluarga
+ABS00974,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-23,Senin,2026-03,Genap 2025/2026,06:51,14:08,Hadir,0,7.28,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS00975,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-23,Senin,2026-03,Genap 2025/2026,06:43,14:24,Hadir,0,7.68,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00976,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:49,14:14,Hadir,0,7.42,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00977,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:59,14:19,Hadir,0,7.33,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00978,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:50,13:57,Hadir,0,7.12,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00979,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:42,14:04,Hadir,0,7.37,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00980,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-24,Selasa,2026-03,Genap 2025/2026,07:38,14:29,Terlambat,38,6.85,Ruang Guru,Manual Admin,Valid,Terlambat 38 menit
+ABS00981,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-24,Selasa,2026-03,Genap 2025/2026,07:30,14:16,Terlambat,30,6.77,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 30 menit
+ABS00982,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-24,Selasa,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit dengan keterangan
+ABS00983,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:41,14:21,Hadir,0,7.67,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00984,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:43,14:03,Hadir,0,7.33,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00985,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:46,13:59,Hadir,0,7.22,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00986,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:56,14:21,Hadir,0,7.42,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS00987,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:50,14:13,Hadir,0,7.38,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS00988,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:53,14:07,Hadir,0,7.23,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00989,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:42,13:58,Hadir,0,7.27,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS00990,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-24,Selasa,2026-03,Genap 2025/2026,06:52,13:52,Hadir,0,7.0,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00991,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:59,14:01,Hadir,0,7.03,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS00992,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:49,14:10,Hadir,0,7.35,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00993,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:47,13:56,Hadir,0,7.15,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS00994,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:40,14:25,Hadir,0,7.75,Kantor TU,QR Code,Valid,Tepat waktu
+ABS00995,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:54,14:11,Hadir,0,7.28,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00996,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:48,14:13,Hadir,0,7.42,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00997,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:40,13:58,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS00998,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-25,Rabu,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS00999,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:52,14:17,Hadir,0,7.42,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS01000,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-25,Rabu,2026-03,Genap 2025/2026,07:52,14:04,Terlambat,52,6.2,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 52 menit
+ABS01001,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:55,14:23,Hadir,0,7.47,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01002,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:44,14:06,Hadir,0,7.37,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS01003,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:38,14:00,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01004,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:55,13:56,Hadir,0,7.02,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01005,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-25,Rabu,2026-03,Genap 2025/2026,06:46,14:25,Hadir,0,7.65,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01006,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:48,13:57,Hadir,0,7.15,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01007,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:41,14:24,Hadir,0,7.72,Kantor TU,Manual Admin,Valid,Tepat waktu
+ABS01008,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:56,14:22,Hadir,0,7.43,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01009,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:37,14:14,Hadir,0,7.62,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01010,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:39,14:00,Hadir,0,7.35,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01011,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:54,14:15,Hadir,0,7.35,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01012,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-26,Kamis,2026-03,Genap 2025/2026,07:26,14:09,Terlambat,26,6.72,Gerbang Sekolah,Mobile GPS,Valid,Terlambat 26 menit
+ABS01013,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:55,14:15,Hadir,0,7.33,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01014,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:46,14:23,Hadir,0,7.62,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS01015,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-26,Kamis,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS01016,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:58,13:55,Hadir,0,6.95,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01017,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:37,14:20,Hadir,0,7.72,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01018,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:51,13:55,Hadir,0,7.07,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS01019,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:55,14:14,Hadir,0,7.32,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01020,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-26,Kamis,2026-03,Genap 2025/2026,06:49,13:58,Hadir,0,7.15,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS01021,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:56,11:42,Hadir,0,4.77,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01022,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-27,Jumat,2026-03,Genap 2025/2026,07:34,11:59,Terlambat,34,4.42,Ruang Guru,QR Code,Perlu Verifikasi,Terlambat 34 menit
+ABS01023,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:57,11:54,Hadir,0,4.95,Gerbang Sekolah,Manual Admin,Valid,Tepat waktu
+ABS01024,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:58,11:47,Hadir,0,4.82,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01025,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:46,11:50,Hadir,0,5.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01026,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:46,11:46,Hadir,0,5.0,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01027,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:51,11:28,Hadir,0,4.62,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01028,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:57,11:51,Hadir,0,4.9,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01029,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-27,Jumat,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Menunggu Verifikasi,Sakit tanpa surat dokter
+ABS01030,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:41,11:46,Hadir,0,5.08,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01031,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-27,Jumat,2026-03,Genap 2025/2026,07:15,11:49,Terlambat,15,4.57,Ruang Guru,Mobile GPS,Valid,Terlambat 15 menit
+ABS01032,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:42,11:53,Hadir,0,5.18,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01033,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:56,11:37,Hadir,0,4.68,Kantor TU,QR Code,Valid,Tepat waktu
+ABS01034,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:43,11:46,Hadir,0,5.05,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01035,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-27,Jumat,2026-03,Genap 2025/2026,06:44,11:27,Hadir,0,4.72,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01036,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:57,12:51,Hadir,0,5.9,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01037,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:52,12:21,Hadir,0,5.48,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01038,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:39,12:48,Hadir,0,6.15,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01039,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:35,12:51,Hadir,0,6.27,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01040,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-28,Sabtu,2026-03,Genap 2025/2026,07:00,12:51,Hadir,0,5.85,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01041,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-28,Sabtu,2026-03,Genap 2025/2026,,,Alfa,0,,,Manual Admin,Perlu Tindak Lanjut,Tidak hadir tanpa keterangan
+ABS01042,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:39,12:23,Hadir,0,5.73,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS01043,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:50,12:31,Hadir,0,5.68,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01044,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:35,12:27,Hadir,0,5.87,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS01045,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-28,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit tanpa surat dokter
+ABS01046,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:58,12:26,Hadir,0,5.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01047,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:56,12:39,Hadir,0,5.72,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01048,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-28,Sabtu,2026-03,Genap 2025/2026,,,Sakit,0,,,Manual Admin,Disetujui,Sakit dengan keterangan
+ABS01049,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-28,Sabtu,2026-03,Genap 2025/2026,06:46,12:23,Hadir,0,5.62,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01050,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-28,Sabtu,2026-03,Genap 2025/2026,07:20,12:52,Terlambat,20,5.53,Gerbang Sekolah,Manual Admin,Valid,Terlambat 20 menit
+ABS01051,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-30,Senin,2026-03,Genap 2025/2026,06:47,14:05,Hadir,0,7.3,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01052,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-30,Senin,2026-03,Genap 2025/2026,06:57,14:20,Hadir,0,7.38,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01053,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-30,Senin,2026-03,Genap 2025/2026,06:37,14:05,Hadir,0,7.47,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01054,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-30,Senin,2026-03,Genap 2025/2026,06:45,13:53,Hadir,0,7.13,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS01055,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-30,Senin,2026-03,Genap 2025/2026,06:52,13:56,Hadir,0,7.07,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01056,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-30,Senin,2026-03,Genap 2025/2026,06:52,14:12,Hadir,0,7.33,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01057,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-30,Senin,2026-03,Genap 2025/2026,07:06,14:19,Terlambat,6,7.22,Ruang Guru,QR Code,Valid,Terlambat 6 menit
+ABS01058,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-30,Senin,2026-03,Genap 2025/2026,06:49,14:25,Hadir,0,7.6,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01059,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-30,Senin,2026-03,Genap 2025/2026,06:53,14:01,Hadir,0,7.13,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01060,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-30,Senin,2026-03,Genap 2025/2026,06:43,14:25,Hadir,0,7.7,Ruang Guru,QR Code,Valid,Tepat waktu
+ABS01061,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-30,Senin,2026-03,Genap 2025/2026,06:44,14:06,Hadir,0,7.37,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01062,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-30,Senin,2026-03,Genap 2025/2026,06:55,14:22,Hadir,0,7.45,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01063,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-30,Senin,2026-03,Genap 2025/2026,06:54,14:13,Hadir,0,7.32,Gerbang Sekolah,QR Code,Valid,Tepat waktu
+ABS01064,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-30,Senin,2026-03,Genap 2025/2026,06:37,14:24,Hadir,0,7.78,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01065,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-30,Senin,2026-03,Genap 2025/2026,06:50,14:25,Hadir,0,7.58,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01066,G001,Ahmad Maulana,L,Guru Mapel,Matematika,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:55,14:10,Hadir,0,7.25,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01067,G002,Siti Nurhayati,P,Guru Mapel,Bahasa Indonesia,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:36,13:58,Hadir,0,7.37,Kantor TU,QR Code,Valid,Tepat waktu
+ABS01068,G003,Budi Santoso,L,Guru Mapel,IPA,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:50,14:02,Hadir,0,7.2,Gerbang Sekolah,Mobile GPS,Valid,Tepat waktu
+ABS01069,G004,Dewi Lestari,P,Guru Mapel,IPS,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:47,14:21,Hadir,0,7.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01070,G005,Rina Kartika,P,Guru Mapel,Bahasa Inggris,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:36,14:13,Hadir,0,7.62,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01071,G006,Agus Prasetyo,L,Guru Mapel,PJOK,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:41,14:21,Hadir,0,7.67,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01072,G007,Nina Wulandari,P,Guru Mapel,Seni Budaya,2026-03-31,Selasa,2026-03,Genap 2025/2026,,,Izin,0,,,Manual Admin,Disetujui,Izin pribadi
+ABS01073,G008,Tono Hidayat,L,Guru Mapel,Prakarya,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:48,14:13,Hadir,0,7.42,Kantor TU,QR Code,Valid,Tepat waktu
+ABS01074,G009,Maya Fitriani,P,Guru Mapel,PPKn,2026-03-31,Selasa,2026-03,Genap 2025/2026,07:22,14:28,Terlambat,22,7.1,Gerbang Sekolah,QR Code,Valid,Terlambat 22 menit
+ABS01075,G010,Dedi Kurniawan,L,Guru Mapel,PAI,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:41,14:23,Hadir,0,7.7,Ruang Guru,Mobile GPS,Valid,Tepat waktu
+ABS01076,G011,Sri Wahyuni,P,Guru BK,BK,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:47,14:02,Hadir,0,7.25,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01077,G012,Hendra Saputra,L,Guru Mapel,TIK/Informatika,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:55,14:01,Hadir,0,7.1,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01078,G013,Lilis Suryani,P,Guru Mapel,Bahasa Jawa,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:38,14:12,Hadir,0,7.57,Kantor TU,Mobile GPS,Valid,Tepat waktu
+ABS01079,G014,Fajar Nugroho,L,Wali Kelas,Matematika,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:38,14:00,Hadir,0,7.37,Kantor TU,QR Code,Valid,Tepat waktu
+ABS01080,G015,Anisa Rahma,P,Wali Kelas,IPA,2026-03-31,Selasa,2026-03,Genap 2025/2026,06:45,14:00,Hadir,0,7.25,Kantor TU,Mobile GPS,Valid,Tepat waktu
